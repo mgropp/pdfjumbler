@@ -83,7 +83,8 @@ class FileOperationsTest {
                 })
                 .saveFile(list, directory.resolve("out.pdf").toFile());
 
-        assertThat(dialogs.errors).singleElement().satisfies(error -> assertThat(error.text())
-                .isEqualTo("disk full"));
+        assertThat(dialogs.errors)
+                .singleElement()
+                .satisfies(error -> assertThat(error.text()).isEqualTo("disk full"));
     }
 }

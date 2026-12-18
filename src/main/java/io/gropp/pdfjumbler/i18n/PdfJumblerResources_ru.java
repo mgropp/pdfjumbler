@@ -43,9 +43,7 @@ public class PdfJumblerResources_ru extends ListResourceBundle implements I18nKe
             {VIEW_LIST, "Ведомость"},
             {VIEW_THUMBNAILS, "Эскиз"},
             {PLUGIN_ERROR_VERSION_INCOMPATIBLE, "Для этого плагина требуется версия PdfJumbler %s."},
-            {
-                ABOUT_TEXT,
-                """
+            {ABOUT_TEXT, """
                 PdfJumbler %s\s
                 Авторские права (C) Мартин Гропп
                 Перевод: s-r-grass
@@ -70,8 +68,7 @@ public class PdfJumblerResources_ru extends ListResourceBundle implements I18nKe
                 PdfBox - Авторские права Apache Foundation (Apache license)
                 FlatLaf - Авторские права FormDev Software GmbH (Apache License)
                 IntelliJ IDEA CE Icons - Авторские права JetBrains s.r.o. (Apache License)
-                Ubuntu Mobile Icons - Авторские права Canonical Ltd. (CC-BY-SA-3.0)"""
-            }
+                Ubuntu Mobile Icons - Авторские права Canonical Ltd. (CC-BY-SA-3.0)"""}
         };
     }
 }

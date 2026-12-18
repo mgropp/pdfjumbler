@@ -76,15 +76,17 @@ public class PdfProcessingFactoryTest {
     void failsWithoutUsableEditor() {
         assertThatThrownBy(() -> new PdfProcessingFactory(
                         List.of(BrokenEditor.class), List.of(RendererA.class), preferences, null, null))
-                .isInstanceOfSatisfying(NoPdfProcessorException.class, e -> assertThat(e.getKind())
-                        .isEqualTo(NoPdfProcessorException.Kind.EDITOR));
+                .isInstanceOfSatisfying(
+                        NoPdfProcessorException.class,
+                        e -> assertThat(e.getKind()).isEqualTo(NoPdfProcessorException.Kind.EDITOR));
     }
 
     @Test
     void failsWithoutUsableRenderer() {
         assertThatThrownBy(() -> new PdfProcessingFactory(List.of(EditorA.class), List.of(), preferences, null, null))
-                .isInstanceOfSatisfying(NoPdfProcessorException.class, e -> assertThat(e.getKind())
-                        .isEqualTo(NoPdfProcessorException.Kind.RENDERER));
+                .isInstanceOfSatisfying(
+                        NoPdfProcessorException.class,
+                        e -> assertThat(e.getKind()).isEqualTo(NoPdfProcessorException.Kind.RENDERER));
     }
 
     @Test

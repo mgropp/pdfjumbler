@@ -97,7 +97,8 @@ class PluginDiscoveryTest {
         writePlugin("broken.jar", currentVersion(), "com.example.Missing", null);
 
         assertThatThrownBy(() -> discovery.discover(pluginDir))
-                .isInstanceOfSatisfying(PluginDiscovery.PluginLoadException.class, e -> assertThat(e.getJarFile())
-                        .hasName("broken.jar"));
+                .isInstanceOfSatisfying(
+                        PluginDiscovery.PluginLoadException.class,
+                        e -> assertThat(e.getJarFile()).hasName("broken.jar"));
     }
 }
