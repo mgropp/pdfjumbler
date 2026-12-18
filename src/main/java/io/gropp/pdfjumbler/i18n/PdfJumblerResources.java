@@ -68,9 +68,7 @@ public class PdfJumblerResources extends ListResourceBundle implements I18nKeys 
             {VIEW_LIST, "List"},
             {VIEW_THUMBNAILS, "Thumbnails only"},
             {PLUGIN_ERROR_VERSION_INCOMPATIBLE, "This plugin requires PdfJumbler version %s."},
-            {
-                ABOUT_TEXT,
-                """
+            {ABOUT_TEXT, """
                 PdfJumbler %s\s
                 Copyright (C) Martin Gropp
 
@@ -94,8 +92,7 @@ public class PdfJumblerResources extends ListResourceBundle implements I18nKeys 
                 PdfBox - Copyright Apache Foundation (Apache License)
                 FlatLaf - Copyright FormDev Software GmbH (Apache License)
                 IntelliJ IDEA CE Icons - Copyright JetBrains s.r.o. (Apache License)
-                Ubuntu Mobile Icons - Copyright Canonical Ltd. (CC-BY-SA-3.0)"""
-            }
+                Ubuntu Mobile Icons - Copyright Canonical Ltd. (CC-BY-SA-3.0)"""}
         };
     }
 }

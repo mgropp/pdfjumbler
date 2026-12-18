@@ -109,8 +109,9 @@ class PdfProcessingSetupTest {
         assertThatThrownBy(() -> createFactory(null, List.of(), BUILT_IN_RENDERERS, null))
                 .isInstanceOf(StartupAborted.class);
 
-        assertThat(errors.fatalErrors).singleElement().satisfies(error -> assertThat(error.status())
-                .isEqualTo(PdfProcessingSetup.EXIT_NO_EDITOR));
+        assertThat(errors.fatalErrors)
+                .singleElement()
+                .satisfies(error -> assertThat(error.status()).isEqualTo(PdfProcessingSetup.EXIT_NO_EDITOR));
     }
 
     @Test
@@ -118,7 +119,8 @@ class PdfProcessingSetupTest {
         assertThatThrownBy(() -> createFactory(null, BUILT_IN_EDITORS, List.of(), null))
                 .isInstanceOf(StartupAborted.class);
 
-        assertThat(errors.fatalErrors).singleElement().satisfies(error -> assertThat(error.status())
-                .isEqualTo(PdfProcessingSetup.EXIT_NO_RENDERER));
+        assertThat(errors.fatalErrors)
+                .singleElement()
+                .satisfies(error -> assertThat(error.status()).isEqualTo(PdfProcessingSetup.EXIT_NO_RENDERER));
     }
 }
