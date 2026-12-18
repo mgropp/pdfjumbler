@@ -36,7 +36,7 @@ dependencies {
 
 spotless {
 	java {
-		palantirJavaFormat("2.103.0")
+		palantirJavaFormat(libs.versions.palantir.java.format.get())
 	}
 }
 

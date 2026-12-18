@@ -4,6 +4,7 @@ pdfbox = "3.0.8"
 batik = "1.20"
 flatlaf = "3.8"
 spotless = "8.12.0"
+palantir-java-format = "2.103.0"
 junit = "6.1.3"
 assertj = "3.27.7"
 jspecify = "1.0.1"
@@ -24,6 +25,7 @@ junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
 junit-jupiter = { module = "org.junit.jupiter:junit-jupiter" }
 junit-platform-launcher = { module = "org.junit.platform:junit-platform-launcher" }
 assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+palantir-java-format = { module = "com.palantir.javaformat:palantir-java-format", version.ref = "palantir-java-format" }
 
 [plugins]
 spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }
