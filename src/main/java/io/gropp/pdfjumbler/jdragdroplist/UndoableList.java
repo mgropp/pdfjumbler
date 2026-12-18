@@ -475,13 +475,13 @@ public class UndoableList<T> implements List<T> {
 
     @Override
     public boolean equals(@Nullable Object other) {
-        if (other instanceof UndoableList) {
-            if (((UndoableList<?>) other).size() != size()) {
+        if (other instanceof UndoableList<?> otherList) {
+            if (otherList.size() != size()) {
                 return false;
             }
 
             Iterator<?> it1 = iterator();
-            Iterator<?> it2 = ((UndoableList<?>) other).iterator();
+            Iterator<?> it2 = otherList.iterator();
 
             while (it1.hasNext()) {
                 Object o1 = it1.next();
